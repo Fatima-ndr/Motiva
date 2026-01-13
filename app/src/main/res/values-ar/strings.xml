@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">موتيفا</string>
+    <string name="welcome_message">مرحبا بك في موتيفا</string>
+    <string name="welcome_subtitle">تعلم لغات جديدة بفعالية</string>
+    <string name="login">تسجيل الدخول</string>
+    <string name="signup">إنشاء حساب</string>
+    <string name="email">البريد الإلكتروني</string>
+    <string name="password">كلمة المرور</string>
+    <string name="forgot_password">نسيت كلمة المرور؟</string>
+    <string name="name">الاسم</string>
+    <string name="confirm_password">تأكيد كلمة المرور</string>
+    <string name="next">متابعة</string>
+    <string name="finish">إنهاء</string>
+    <string name="select_native_language">ما هي لغتك الأم؟</string>
+    <string name="select_target_language">أي لغة تريد أن تتعلم؟</string>
+    <string name="select_goal">لماذا تتعلم هذه اللغة؟</string>
+
+    <string name="select_skills">ما هي المهارات التي تريد التركيز عليها؟</string>
+    <string name="select_level">كيف تقيم مستواك الحالي؟</string>
+    <string name="start_assessment">بدء التقييم</string>
+    <string name="assessment_title">تقييم اللغة</string>
+    <string name="result_title">مسار التعلم الخاص بك</string>
+    <string name="recommended_level">المستوى الموصى به</string>
+    <string name="start_learning">بدء التعلم</string>
+    <string name="assessment_instruction">حدد الكلمات التي تعرفها:</string>
+    <string name="assessment_result_details">بناءً على تقييمك، نوصي بالبدء بالمستوى %1$s لتعزيز أساسياتك.</string>
+    <string name="learning_path_saved">تم حفظ مسار التعلم!</string>
+    <string name="error_saving_path">خطأ في الحفظ</string>
+
+    <!-- Missing Translations -->
+    <string name="please_select_language">الرجاء اختيار لغة</string>
+    <string name="login_success">تم تسجيل الدخول بنجاح</string>
+    <string name="invalid_email_password">البريد الإلكتروني أو كلمة المرور غير صالحة</string>
+    <string name="fill_all_fields">يرجى ملء جميع الحقول</string>
+    <string name="user_exists">المستخدم موجود بالفعل</string>
+    <string name="registration_success">تم التسجيل بنجاح</string>
+    <string name="registration_failed">فشل التسجيل</string>
+    <string name="passwords_mismatch">كلمات المرور غير متطابقة</string>
+    <string name="enter_email">الرجاء إدخال البريد الإلكتروني</string>
+    <string name="reset_link_sent">تم إرسال رابط إعادة التعيين إلى </string>
+    
+    <string name="goal_travel">سفر</string>
+    <string name="goal_work">عمل</string>
+    <string name="goal_studies">دراسة</string>
+    <string name="goal_culture">ثقافة</string>
+    <string name="please_select_goal">الرجاء تحديد هدف</string>
+    
+    <string name="select_time">ما هو الهدف اليومي الذي تود تحقيقه؟</string>
+    <string name="time_10_min">10 دقائق / يوم</string>
+    <string name="time_15_min">15 دقيقة / يوم</string>
+    <string name="time_30_min">30 دقيقة / يوم</string>
+    <string name="time_1_hour">1 ساعة / يوم</string>
+    <string name="please_select_time">الرجاء تحديد هدفك اليومي</string>
+    
+    <string name="select_reminder_time">في أي وقت تريد أن تبدأ ممارستك اليومية؟</string>
+    <string name="set_reminder">ضبط التذكير</string>
+    
+    <string name="skill_writing">كتابة</string>
+    <string name="skill_listening">استماع</string>
+    <string name="skill_speaking">تحدث</string>
+    <string name="skill_reading">قراءة</string>
+    <string name="please_select_skill">الرجاء تحديد مهارة</string>
+    
+    <string name="level_beginner">مبتدئ</string>
+    <string name="level_intermediate">متوسط</string>
+    <string name="level_advanced">متقدم</string>
+    <string name="please_select_level">الرجاء تحديد مستواك التقديري</string>
+
+    <!-- Dashboard Strings -->
+    <string name="welcome_user">مرحبا، %1$s 👋</string>
+    <string name="lets_learn">لنتعلم شيئا جديدا!</string>
+    <string name="continue_lesson">أكمل درسك</string>
+    <string name="continue_action">متابعة</string>
+    <string name="your_progress">تقدمك</string>
+    <string name="quick_actions">إجراءات سريعة</string>
+    <string name="action_lessons">دروس</string>
+    <string name="action_listening">استماع</string>
+    <string name="action_speaking">تحدث</string>
+    <string name="action_flashcards">بطاقات</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_lessons">دروس</string>
+    <string name="nav_ai_chat">دردشة الذكاء الاصطناعي</string>
+    <string name="nav_profile">الملف الشخصي</string>
+    
+    <!-- Language Names -->
+    <string name="lang_french">الفرنسية</string>
+    <string name="lang_english">الإنجليزية</string>
+    <string name="lang_arabic">العربية</string>
+
+    <!-- Assessment Stages -->
+    <string name="assessment_stage_1">مستوى مبتدئ A1-A2</string>
+    <string name="assessment_stage_2">مستوى متوسط B1-B2</string>
+    <string name="assessment_stage_3">مستوى متقدم C1-C2</string>
+
+    <string-array name="words_a1_a2">
+        <item>تفاحة</item>
+        <item>ماء</item>
+        <item>بيت</item>
+        <item>عائلة</item>
+        <item>شمس</item>
+        <item>كتاب</item>
+        <item>كرسي</item>
+        <item>طاولة</item>
+        <item>كلب</item>
+        <item>قطة</item>
+        <item>طعام</item>
+        <item>حليب</item>
+        <item>يركض</item>
+        <item>يذهب</item>
+        <item>صغير</item>
+        <item>كبير</item>
+        <item>أزرق</item>
+    </string-array>
+
+    <string-array name="words_b1_b2">
+        <item>يحسن</item>
+        <item>تحدي</item>
+        <item>بيئة</item>
+        <item>قرار</item>
+        <item>خبرة</item>
+        <item>هدف</item>
+        <item>حل</item>
+        <item>يزيد</item>
+        <item>يقلل</item>
+        <item>يصف</item>
+        <item>يحمي</item>
+        <item>ثقافة</item>
+        <item>رأي</item>
+        <item>ذاكرة</item>
+        <item>مبدع</item>
+        <item>طاقة</item>
+        <item>مسؤول</item>
+    </string-array>
+
+    <string-array name="words_c1_c2">
+        <item>مع ذلك</item>
+        <item>هام</item>
+        <item>تعقيد</item>
+        <item>تفسير</item>
+        <item>ظاهرة</item>
+        <item>فرضية</item>
+        <item>تقييم</item>
+        <item>منظور</item>
+        <item>مستدام</item>
+        <item>تحول</item>
+        <item>دمج</item>
+        <item>تحليلي</item>
+        <item>ابتكار</item>
+        <item>استدلال</item>
+        <item>تنفيذ</item>
+        <item>سياقي</item>
+        <item>تماسك</item>
+    </string-array>
+</resources>

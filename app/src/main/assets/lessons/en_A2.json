@@ -1,0 +1,394 @@
+{
+    "level": "A2",
+    "levelName": "Elementary",
+    "lessons": [
+        {
+            "id": "a2_1",
+            "title": "Past Actions",
+            "icon": "📅",
+            "description": "Talk about yesterday",
+            "xp": 15,
+            "exercises": [
+                {
+                    "type": "learn",
+                    "word": "Walked",
+                    "image": "img_walking",
+                    "audio": "audio_walked",
+                    "sentence": "I walked to school."
+                },
+                {
+                    "type": "learn",
+                    "word": "Played",
+                    "image": "img_playing",
+                    "audio": "audio_played",
+                    "sentence": "We played football."
+                },
+                {
+                    "type": "learn",
+                    "word": "Watched",
+                    "image": "img_watching_tv",
+                    "audio": "audio_watched",
+                    "sentence": "She watched a movie."
+                },
+                {
+                    "type": "learn",
+                    "word": "Ate",
+                    "image": "img_eating",
+                    "audio": "audio_ate",
+                    "sentence": "I ate breakfast."
+                },
+                {
+                    "type": "match_image",
+                    "instruction": "What did he do?",
+                    "word": "Played",
+                    "audio": "audio_played",
+                    "options": [
+                        "img_walking",
+                        "img_playing",
+                        "img_watching_tv"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "type": "listen_select",
+                    "instruction": "Listen and select",
+                    "audio": "audio_walked",
+                    "options": [
+                        "Walked",
+                        "Played",
+                        "Watched"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "type": "fill_blank",
+                    "instruction": "Complete: Yesterday, I ___ TV.",
+                    "sentence": "Yesterday, I ___ TV.",
+                    "options": [
+                        "watch",
+                        "watched",
+                        "watching"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "id": "a2_2",
+            "title": "Places",
+            "icon": "🏠",
+            "description": "Learn about locations",
+            "xp": 15,
+            "exercises": [
+                {
+                    "type": "learn",
+                    "word": "School",
+                    "image": "img_school",
+                    "audio": "audio_school",
+                    "sentence": "I go to school."
+                },
+                {
+                    "type": "learn",
+                    "word": "Hospital",
+                    "image": "img_hospital",
+                    "audio": "audio_hospital",
+                    "sentence": "The hospital is big."
+                },
+                {
+                    "type": "learn",
+                    "word": "Restaurant",
+                    "image": "img_restaurant",
+                    "audio": "audio_restaurant",
+                    "sentence": "We eat at the restaurant."
+                },
+                {
+                    "type": "learn",
+                    "word": "Park",
+                    "image": "img_park",
+                    "audio": "audio_park",
+                    "sentence": "Children play in the park."
+                },
+                {
+                    "type": "match_image",
+                    "instruction": "Where is this?",
+                    "word": "School",
+                    "audio": "audio_school",
+                    "options": [
+                        "img_hospital",
+                        "img_school",
+                        "img_park"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "type": "tap_pairs",
+                    "instruction": "Match the pairs",
+                    "pairs": [
+                        {
+                            "image": "img_school",
+                            "word": "School"
+                        },
+                        {
+                            "image": "img_hospital",
+                            "word": "Hospital"
+                        },
+                        {
+                            "image": "img_restaurant",
+                            "word": "Restaurant"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "a2_3",
+            "title": "Weather",
+            "icon": "🌤️",
+            "description": "Describe the weather",
+            "xp": 15,
+            "exercises": [
+                {
+                    "type": "learn",
+                    "word": "Sunny",
+                    "image": "img_sunny",
+                    "audio": "audio_sunny",
+                    "sentence": "It's sunny today."
+                },
+                {
+                    "type": "learn",
+                    "word": "Rainy",
+                    "image": "img_rainy",
+                    "audio": "audio_rainy",
+                    "sentence": "It's rainy outside."
+                },
+                {
+                    "type": "learn",
+                    "word": "Cloudy",
+                    "image": "img_cloudy",
+                    "audio": "audio_cloudy",
+                    "sentence": "The sky is cloudy."
+                },
+                {
+                    "type": "learn",
+                    "word": "Snowy",
+                    "image": "img_snowy",
+                    "audio": "audio_snowy",
+                    "sentence": "Winter is snowy."
+                },
+                {
+                    "type": "match_image",
+                    "instruction": "What's the weather?",
+                    "word": "Rainy",
+                    "audio": "audio_rainy",
+                    "options": [
+                        "img_sunny",
+                        "img_rainy",
+                        "img_snowy"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "type": "listen_select",
+                    "instruction": "Listen and select",
+                    "audio": "audio_sunny",
+                    "options": [
+                        "Rainy",
+                        "Sunny",
+                        "Cloudy"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "id": "a2_4",
+            "title": "Clothes",
+            "icon": "👕",
+            "description": "Learn clothing vocabulary",
+            "xp": 15,
+            "exercises": [
+                {
+                    "type": "learn",
+                    "word": "Shirt",
+                    "image": "img_shirt",
+                    "audio": "audio_shirt",
+                    "sentence": "I wear a shirt."
+                },
+                {
+                    "type": "learn",
+                    "word": "Pants",
+                    "image": "img_pants",
+                    "audio": "audio_pants",
+                    "sentence": "My pants are blue."
+                },
+                {
+                    "type": "learn",
+                    "word": "Shoes",
+                    "image": "img_shoes",
+                    "audio": "audio_shoes",
+                    "sentence": "I put on my shoes."
+                },
+                {
+                    "type": "learn",
+                    "word": "Hat",
+                    "image": "img_hat",
+                    "audio": "audio_hat",
+                    "sentence": "He wears a hat."
+                },
+                {
+                    "type": "match_image",
+                    "instruction": "What is this?",
+                    "word": "Shoes",
+                    "audio": "audio_shoes",
+                    "options": [
+                        "img_shirt",
+                        "img_shoes",
+                        "img_hat"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "type": "tap_pairs",
+                    "instruction": "Match the pairs",
+                    "pairs": [
+                        {
+                            "image": "img_shirt",
+                            "word": "Shirt"
+                        },
+                        {
+                            "image": "img_pants",
+                            "word": "Pants"
+                        },
+                        {
+                            "image": "img_shoes",
+                            "word": "Shoes"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "a2_5",
+            "title": "Activities",
+            "icon": "⚽",
+            "description": "Learn action words",
+            "xp": 15,
+            "exercises": [
+                {
+                    "type": "learn",
+                    "word": "Running",
+                    "image": "img_running",
+                    "audio": "audio_running",
+                    "sentence": "He is running fast."
+                },
+                {
+                    "type": "learn",
+                    "word": "Swimming",
+                    "image": "img_swimming",
+                    "audio": "audio_swimming",
+                    "sentence": "She is swimming."
+                },
+                {
+                    "type": "learn",
+                    "word": "Reading",
+                    "image": "img_reading",
+                    "audio": "audio_reading",
+                    "sentence": "I like reading books."
+                },
+                {
+                    "type": "learn",
+                    "word": "Cooking",
+                    "image": "img_cooking",
+                    "audio": "audio_cooking",
+                    "sentence": "Mom is cooking dinner."
+                },
+                {
+                    "type": "match_image",
+                    "instruction": "What is she doing?",
+                    "word": "Swimming",
+                    "audio": "audio_swimming",
+                    "options": [
+                        "img_running",
+                        "img_swimming",
+                        "img_reading"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "type": "listen_select",
+                    "instruction": "Listen and select",
+                    "audio": "audio_cooking",
+                    "options": [
+                        "Running",
+                        "Reading",
+                        "Cooking"
+                    ],
+                    "answer": 2
+                }
+            ]
+        },
+        {
+            "id": "a2_6",
+            "title": "Time",
+            "icon": "🕐",
+            "description": "Tell the time",
+            "xp": 20,
+            "exercises": [
+                {
+                    "type": "learn",
+                    "word": "Morning",
+                    "image": "img_morning_time",
+                    "audio": "audio_morning",
+                    "sentence": "I wake up in the morning."
+                },
+                {
+                    "type": "learn",
+                    "word": "Afternoon",
+                    "image": "img_afternoon",
+                    "audio": "audio_afternoon",
+                    "sentence": "I have lunch in the afternoon."
+                },
+                {
+                    "type": "learn",
+                    "word": "Evening",
+                    "image": "img_evening",
+                    "audio": "audio_evening",
+                    "sentence": "I watch TV in the evening."
+                },
+                {
+                    "type": "learn",
+                    "word": "Night",
+                    "image": "img_night_time",
+                    "audio": "audio_night",
+                    "sentence": "I sleep at night."
+                },
+                {
+                    "type": "match_image",
+                    "instruction": "What time of day?",
+                    "word": "Night",
+                    "audio": "audio_night",
+                    "options": [
+                        "img_morning_time",
+                        "img_afternoon",
+                        "img_night_time"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "type": "order_words",
+                    "instruction": "Put in order",
+                    "words": [
+                        "Evening",
+                        "Morning",
+                        "Afternoon"
+                    ],
+                    "answer": [
+                        1,
+                        2,
+                        0
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,480 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="24dp"
+            android:paddingTop="24dp"
+            android:paddingBottom="16dp">
+
+            <ImageButton
+                android:id="@+id/btn_back"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@drawable/ic_arrow_back"
+                android:background="@drawable/bg_rounded_30dp"
+                android:backgroundTint="#F5F5F5"
+                android:padding="10dp"
+                app:tint="@color/text_primary"/>
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="16dp"
+                android:text="English Lessons"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="@color/text_primary"/>
+
+            <TextView
+                android:id="@+id/btn_language_selector"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🇬🇧"
+                android:textSize="24sp"/>
+        </LinearLayout>
+
+        <!-- Lessons Tree Path -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="24dp"
+            android:paddingBottom="32dp">
+
+            <!-- ═══════════════════════════════════════ -->
+            <!-- LEVEL A1 - Beginner -->
+            <!-- ═══════════════════════════════════════ -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="16dp"
+                android:text="A1 - Beginner"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#9C6FDE"/>
+
+            <!-- Row 1: Center -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:layout_marginBottom="8dp">
+
+                <include layout="@layout/item_lesson_tree_node"
+                    android:id="@+id/lesson_a1_1"/>
+            </LinearLayout>
+
+            <!-- Row 2: Left-Center -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_horizontal"
+                android:layout_marginBottom="8dp">
+
+                <include layout="@layout/item_lesson_tree_node"
+                    android:id="@+id/lesson_a1_2"
+                    android:layout_marginEnd="48dp"/>
+
+                <include layout="@layout/item_lesson_tree_node"
+                    android:id="@+id/lesson_a1_3"/>
+            </LinearLayout>
+
+            <!-- Row 3: Right side -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="end"
+                android:paddingEnd="48dp"
+                android:layout_marginBottom="8dp">
+
+                <include layout="@layout/item_lesson_tree_node"
+                    android:id="@+id/lesson_a1_4"/>
+            </LinearLayout>
+
+            <!-- Row 4: Left-Center -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_horizontal"
+                android:layout_marginBottom="8dp">
+
+                <include layout="@layout/item_lesson_tree_node"
+                    android:id="@+id/lesson_a1_5"
+                    android:layout_marginEnd="48dp"/>
+
+                <include layout="@layout/item_lesson_tree_node"
+                    android:id="@+id/lesson_a1_6"/>
+            </LinearLayout>
+
+            <!-- ═══════════════════════════════════════ -->
+            <!-- LEVEL A2 - Elementary -->
+            <!-- ═══════════════════════════════════════ -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="32dp"
+                android:layout_marginBottom="16dp"
+                android:text="A2 - Elementary"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#9C6FDE"/>
+
+            <!-- Row 1 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:layout_marginBottom="8dp">
+
+                <include layout="@layout/item_lesson_tree_node"
+                    android:id="@+id/lesson_a2_1"/>
+            </LinearLayout>
+
+            <!-- Row 2 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_horizontal"
+                android:layout_marginBottom="8dp">
+
+                <include layout="@layout/item_lesson_tree_node"
+                    android:id="@+id/lesson_a2_2"
+                    android:layout_marginEnd="48dp"/>
+
+                <include layout="@layout/item_lesson_tree_node"
+                    android:id="@+id/lesson_a2_3"/>
+            </LinearLayout>
+
+            <!-- Row 3 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="start"
+                android:paddingStart="48dp"
+                android:layout_marginBottom="8dp">
+
+                <include layout="@layout/item_lesson_tree_node"
+                    android:id="@+id/lesson_a2_4"/>
+            </LinearLayout>
+
+            <!-- Row 4 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_horizontal"
+                android:layout_marginBottom="8dp">
+
+                <include layout="@layout/item_lesson_tree_node"
+                    android:id="@+id/lesson_a2_5"
+                    android:layout_marginEnd="48dp"/>
+
+                <include layout="@layout/item_lesson_tree_node"
+                    android:id="@+id/lesson_a2_6"/>
+            </LinearLayout>
+
+            <!-- ═══════════════════════════════════════ -->
+            <!-- LEVEL B1 - Intermediate -->
+            <!-- ═══════════════════════════════════════ -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="32dp"
+                android:layout_marginBottom="16dp"
+                android:text="B1 - Intermediate"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#9C6FDE"/>
+
+            <!-- Row 1 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:layout_marginBottom="8dp">
+
+                <include layout="@layout/item_lesson_tree_node"
+                    android:id="@+id/lesson_b1_1"/>
+            </LinearLayout>
+
+            <!-- Row 2 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_horizontal"
+                android:layout_marginBottom="8dp">
+
+                <include layout="@layout/item_lesson_tree_node"
+                    android:id="@+id/lesson_b1_2"
+                    android:layout_marginEnd="48dp"/>
+
+                <include layout="@layout/item_lesson_tree_node"
+                    android:id="@+id/lesson_b1_3"/>
+            </LinearLayout>
+
+            <!-- Row 3 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="end"
+                android:paddingEnd="48dp"
+                android:layout_marginBottom="8dp">
+
+                <include layout="@layout/item_lesson_tree_node"
+                    android:id="@+id/lesson_b1_4"/>
+            </LinearLayout>
+
+            <!-- Row 4 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_horizontal"
+                android:layout_marginBottom="8dp">
+
+                <include layout="@layout/item_lesson_tree_node"
+                    android:id="@+id/lesson_b1_5"
+                    android:layout_marginEnd="48dp"/>
+
+                <include layout="@layout/item_lesson_tree_node"
+                    android:id="@+id/lesson_b1_6"/>
+            </LinearLayout>
+
+            <!-- ═══════════════════════════════════════ -->
+            <!-- LEVEL B2 - Upper Intermediate -->
+            <!-- ═══════════════════════════════════════ -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="32dp"
+                android:layout_marginBottom="16dp"
+                android:text="B2 - Upper Intermediate"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#9C6FDE"/>
+
+            <!-- Row 1 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:layout_marginBottom="8dp">
+
+                <include layout="@layout/item_lesson_tree_node"
+                    android:id="@+id/lesson_b2_1"/>
+            </LinearLayout>
+
+            <!-- Row 2 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_horizontal"
+                android:layout_marginBottom="8dp">
+
+                <include layout="@layout/item_lesson_tree_node"
+                    android:id="@+id/lesson_b2_2"
+                    android:layout_marginEnd="48dp"/>
+
+                <include layout="@layout/item_lesson_tree_node"
+                    android:id="@+id/lesson_b2_3"/>
+            </LinearLayout>
+
+            <!-- Row 3 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="start"
+                android:paddingStart="48dp"
+                android:layout_marginBottom="8dp">
+
+                <include layout="@layout/item_lesson_tree_node"
+                    android:id="@+id/lesson_b2_4"/>
+            </LinearLayout>
+
+            <!-- Row 4 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_horizontal"
+                android:layout_marginBottom="8dp">
+
+                <include layout="@layout/item_lesson_tree_node"
+                    android:id="@+id/lesson_b2_5"
+                    android:layout_marginEnd="48dp"/>
+
+                <include layout="@layout/item_lesson_tree_node"
+                    android:id="@+id/lesson_b2_6"/>
+            </LinearLayout>
+
+            <!-- ═══════════════════════════════════════ -->
+            <!-- LEVEL C1 - Advanced -->
+            <!-- ═══════════════════════════════════════ -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="32dp"
+                android:layout_marginBottom="16dp"
+                android:text="C1 - Advanced"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#9C6FDE"/>
+
+            <!-- Row 1 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:layout_marginBottom="8dp">
+
+                <include layout="@layout/item_lesson_tree_node"
+                    android:id="@+id/lesson_c1_1"/>
+            </LinearLayout>
+
+            <!-- Row 2 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_horizontal"
+                android:layout_marginBottom="8dp">
+
+                <include layout="@layout/item_lesson_tree_node"
+                    android:id="@+id/lesson_c1_2"
+                    android:layout_marginEnd="48dp"/>
+
+                <include layout="@layout/item_lesson_tree_node"
+                    android:id="@+id/lesson_c1_3"/>
+            </LinearLayout>
+
+            <!-- Row 3 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="end"
+                android:paddingEnd="48dp"
+                android:layout_marginBottom="8dp">
+
+                <include layout="@layout/item_lesson_tree_node"
+                    android:id="@+id/lesson_c1_4"/>
+            </LinearLayout>
+
+            <!-- Row 4 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_horizontal"
+                android:layout_marginBottom="8dp">
+
+                <include layout="@layout/item_lesson_tree_node"
+                    android:id="@+id/lesson_c1_5"
+                    android:layout_marginEnd="48dp"/>
+
+                <include layout="@layout/item_lesson_tree_node"
+                    android:id="@+id/lesson_c1_6"/>
+            </LinearLayout>
+
+            <!-- ═══════════════════════════════════════ -->
+            <!-- LEVEL C2 - Mastery -->
+            <!-- ═══════════════════════════════════════ -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="32dp"
+                android:layout_marginBottom="16dp"
+                android:text="C2 - Mastery"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#9C6FDE"/>
+
+            <!-- Row 1 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:layout_marginBottom="8dp">
+
+                <include layout="@layout/item_lesson_tree_node"
+                    android:id="@+id/lesson_c2_1"/>
+            </LinearLayout>
+
+            <!-- Row 2 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_horizontal"
+                android:layout_marginBottom="8dp">
+
+                <include layout="@layout/item_lesson_tree_node"
+                    android:id="@+id/lesson_c2_2"
+                    android:layout_marginEnd="48dp"/>
+
+                <include layout="@layout/item_lesson_tree_node"
+                    android:id="@+id/lesson_c2_3"/>
+            </LinearLayout>
+
+            <!-- Row 3 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="start"
+                android:paddingStart="48dp"
+                android:layout_marginBottom="8dp">
+
+                <include layout="@layout/item_lesson_tree_node"
+                    android:id="@+id/lesson_c2_4"/>
+            </LinearLayout>
+
+            <!-- Row 4 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_horizontal"
+                android:layout_marginBottom="8dp">
+
+                <include layout="@layout/item_lesson_tree_node"
+                    android:id="@+id/lesson_c2_5"
+                    android:layout_marginEnd="48dp"/>
+
+                <include layout="@layout/item_lesson_tree_node"
+                    android:id="@+id/lesson_c2_6"/>
+            </LinearLayout>
+
+            <!-- Trophy at the end -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:layout_marginTop="24dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🏆"
+                    android:textSize="48sp"/>
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:layout_marginTop="8dp"
+                android:text="Complete all lessons to master English!"
+                android:textSize="14sp"
+                android:textColor="@color/text_secondary"/>
+
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

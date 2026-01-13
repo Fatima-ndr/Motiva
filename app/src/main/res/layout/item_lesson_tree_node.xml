@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="80dp"
+    android:layout_height="wrap_content"
+    android:clickable="true"
+    android:focusable="true">
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <!-- Lesson Circle Node -->
+        <FrameLayout
+            android:layout_width="64dp"
+            android:layout_height="64dp">
+
+            <!-- Background Circle -->
+            <View
+                android:id="@+id/view_lesson_bg"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:background="@drawable/bg_lesson_node"/>
+
+            <!-- Progress Ring (optional) -->
+            <ProgressBar
+                android:id="@+id/progress_lesson"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:indeterminate="false"
+                android:max="100"
+                android:progress="0"
+                android:progressDrawable="@drawable/progress_circle"
+                android:visibility="gone"/>
+
+            <!-- Icon/Emoji -->
+            <TextView
+                android:id="@+id/tv_lesson_icon"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:text="⭐"
+                android:textSize="28sp"/>
+
+            <!-- Lock Icon for locked lessons -->
+            <ImageView
+                android:id="@+id/iv_lock"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_gravity="center"
+                android:src="@drawable/ic_lock"
+                app:tint="#BDBDBD"
+                android:visibility="gone"/>
+
+            <!-- Checkmark for completed lessons -->
+            <ImageView
+                android:id="@+id/iv_completed"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:layout_gravity="bottom|end"
+                android:layout_margin="2dp"
+                android:src="@drawable/ic_check_circle"
+                app:tint="#4CAF50"
+                android:visibility="gone"/>
+        </FrameLayout>
+
+        <!-- Lesson Title -->
+        <TextView
+            android:id="@+id/tv_lesson_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:gravity="center"
+            android:maxWidth="80dp"
+            android:maxLines="2"
+            android:ellipsize="end"
+            android:text="Lesson"
+            android:textSize="11sp"
+            android:textColor="@color/text_primary"/>
+
+    </LinearLayout>
+</FrameLayout>

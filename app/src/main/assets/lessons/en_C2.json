@@ -1,0 +1,393 @@
+{
+    "level": "C2",
+    "levelName": "Mastery",
+    "lessons": [
+        {
+            "id": "c2_1",
+            "title": "Native Expressions",
+            "icon": "🗣️",
+            "description": "Slang and casual speech",
+            "xp": 35,
+            "exercises": [
+                {
+                    "type": "learn",
+                    "word": "Gonna",
+                    "image": "img_gonna",
+                    "audio": "audio_gonna",
+                    "sentence": "I'm gonna go home."
+                },
+                {
+                    "type": "learn",
+                    "word": "Wanna",
+                    "image": "img_wanna",
+                    "audio": "audio_wanna",
+                    "sentence": "Do you wanna come?"
+                },
+                {
+                    "type": "learn",
+                    "word": "Hang out",
+                    "image": "img_hang_out",
+                    "audio": "audio_hang_out",
+                    "sentence": "Let's hang out this weekend."
+                },
+                {
+                    "type": "learn",
+                    "word": "Chill",
+                    "image": "img_chill",
+                    "audio": "audio_chill",
+                    "sentence": "Just chill, relax."
+                },
+                {
+                    "type": "fill_blank",
+                    "instruction": "Complete with slang",
+                    "sentence": "I'm ___ eat pizza.",
+                    "options": [
+                        "going to",
+                        "gonna",
+                        "will"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "type": "listen_select",
+                    "instruction": "Listen and select",
+                    "audio": "audio_hang_out",
+                    "options": [
+                        "Chill",
+                        "Hang out",
+                        "Gonna"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "id": "c2_2",
+            "title": "Literature",
+            "icon": "📚",
+            "description": "Literary terms",
+            "xp": 35,
+            "exercises": [
+                {
+                    "type": "learn",
+                    "word": "Metaphor",
+                    "image": "img_metaphor",
+                    "audio": "audio_metaphor",
+                    "sentence": "Life is a journey."
+                },
+                {
+                    "type": "learn",
+                    "word": "Symbolism",
+                    "image": "img_symbolism",
+                    "audio": "audio_symbolism",
+                    "sentence": "The dove symbolizes peace."
+                },
+                {
+                    "type": "learn",
+                    "word": "Narrative",
+                    "image": "img_narrative",
+                    "audio": "audio_narrative",
+                    "sentence": "The narrative is compelling."
+                },
+                {
+                    "type": "learn",
+                    "word": "Protagonist",
+                    "image": "img_protagonist",
+                    "audio": "audio_protagonist",
+                    "sentence": "The protagonist is brave."
+                },
+                {
+                    "type": "match_image",
+                    "instruction": "What literary device is this?",
+                    "word": "Metaphor",
+                    "audio": "audio_metaphor",
+                    "options": [
+                        "img_symbolism",
+                        "img_metaphor",
+                        "img_narrative"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "type": "fill_blank",
+                    "instruction": "The main character is the ___.",
+                    "sentence": "The main character is the ___.",
+                    "options": [
+                        "Antagonist",
+                        "Protagonist",
+                        "Narrator"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "id": "c2_3",
+            "title": "Advanced Idioms",
+            "icon": "🎯",
+            "description": "Rare expressions",
+            "xp": 35,
+            "exercises": [
+                {
+                    "type": "learn",
+                    "word": "The ball is in your court",
+                    "image": "img_your_decision",
+                    "audio": "audio_ball_court",
+                    "sentence": "I made the offer, the ball is in your court."
+                },
+                {
+                    "type": "learn",
+                    "word": "Burn the midnight oil",
+                    "image": "img_late_night_work",
+                    "audio": "audio_midnight_oil",
+                    "sentence": "I burned the midnight oil studying."
+                },
+                {
+                    "type": "learn",
+                    "word": "Once in a blue moon",
+                    "image": "img_rare",
+                    "audio": "audio_blue_moon",
+                    "sentence": "He visits once in a blue moon."
+                },
+                {
+                    "type": "learn",
+                    "word": "A blessing in disguise",
+                    "image": "img_hidden_good",
+                    "audio": "audio_blessing_disguise",
+                    "sentence": "The delay was a blessing in disguise."
+                },
+                {
+                    "type": "match_image",
+                    "instruction": "What does this idiom mean?",
+                    "word": "Once in a blue moon",
+                    "audio": "audio_blue_moon",
+                    "options": [
+                        "img_often",
+                        "img_rare",
+                        "img_never"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "type": "listen_select",
+                    "instruction": "Listen and select",
+                    "audio": "audio_midnight_oil",
+                    "options": [
+                        "Ball in your court",
+                        "Burn the midnight oil",
+                        "Blue moon"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "id": "c2_4",
+            "title": "Public Speaking",
+            "icon": "🎙️",
+            "description": "Presentation skills",
+            "xp": 35,
+            "exercises": [
+                {
+                    "type": "learn",
+                    "word": "Audience engagement",
+                    "image": "img_audience",
+                    "audio": "audio_audience_engagement",
+                    "sentence": "Audience engagement is key."
+                },
+                {
+                    "type": "learn",
+                    "word": "Rhetorical question",
+                    "image": "img_rhetorical",
+                    "audio": "audio_rhetorical",
+                    "sentence": "Why do we fall?"
+                },
+                {
+                    "type": "learn",
+                    "word": "Call to action",
+                    "image": "img_call_action",
+                    "audio": "audio_call_action",
+                    "sentence": "End with a call to action."
+                },
+                {
+                    "type": "learn",
+                    "word": "Persuasive",
+                    "image": "img_persuasive",
+                    "audio": "audio_persuasive",
+                    "sentence": "His speech was persuasive."
+                },
+                {
+                    "type": "match_image",
+                    "instruction": "What is this?",
+                    "word": "Call to action",
+                    "audio": "audio_call_action",
+                    "options": [
+                        "img_rhetorical",
+                        "img_call_action",
+                        "img_audience"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "type": "fill_blank",
+                    "instruction": "Complete: End with a ___.",
+                    "sentence": "End with a ___.",
+                    "options": [
+                        "question",
+                        "call to action",
+                        "joke"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "id": "c2_5",
+            "title": "Cultural Nuances",
+            "icon": "🌍",
+            "description": "British vs American",
+            "xp": 35,
+            "exercises": [
+                {
+                    "type": "learn",
+                    "word": "Lift / Elevator",
+                    "image": "img_elevator",
+                    "audio": "audio_lift_elevator",
+                    "sentence": "Take the lift (UK) / elevator (US)."
+                },
+                {
+                    "type": "learn",
+                    "word": "Flat / Apartment",
+                    "image": "img_apartment",
+                    "audio": "audio_flat_apartment",
+                    "sentence": "I live in a flat (UK) / apartment (US)."
+                },
+                {
+                    "type": "learn",
+                    "word": "Chips / Fries",
+                    "image": "img_fries",
+                    "audio": "audio_chips_fries",
+                    "sentence": "UK: chips = US: fries"
+                },
+                {
+                    "type": "learn",
+                    "word": "Autumn / Fall",
+                    "image": "img_autumn",
+                    "audio": "audio_autumn_fall",
+                    "sentence": "UK: autumn = US: fall"
+                },
+                {
+                    "type": "fill_blank",
+                    "instruction": "In British English, elevator is ___.",
+                    "sentence": "In British English, elevator is ___.",
+                    "options": [
+                        "Lift",
+                        "Escalator",
+                        "Stairs"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "type": "listen_select",
+                    "instruction": "Listen and select",
+                    "audio": "audio_flat_apartment",
+                    "options": [
+                        "Flat / Apartment",
+                        "Lift / Elevator",
+                        "Chips / Fries"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "id": "c2_6",
+            "title": "Mastery Review",
+            "icon": "🏆",
+            "description": "Final challenge",
+            "xp": 50,
+            "exercises": [
+                {
+                    "type": "learn",
+                    "word": "Fluent",
+                    "image": "img_fluent",
+                    "audio": "audio_fluent",
+                    "sentence": "She is fluent in English."
+                },
+                {
+                    "type": "learn",
+                    "word": "Proficiency",
+                    "image": "img_proficiency",
+                    "audio": "audio_proficiency",
+                    "sentence": "He achieved high proficiency."
+                },
+                {
+                    "type": "learn",
+                    "word": "Mastery",
+                    "image": "img_mastery",
+                    "audio": "audio_mastery",
+                    "sentence": "Language mastery takes time."
+                },
+                {
+                    "type": "learn",
+                    "word": "Native-like",
+                    "image": "img_native",
+                    "audio": "audio_native_like",
+                    "sentence": "Her accent is native-like."
+                },
+                {
+                    "type": "fill_blank",
+                    "instruction": "Complete: Had it not ___ for you...",
+                    "sentence": "Had it not ___ for you, I'd have failed.",
+                    "options": [
+                        "be",
+                        "been",
+                        "being"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "type": "match_image",
+                    "instruction": "What represents mastery?",
+                    "word": "Mastery",
+                    "audio": "audio_mastery",
+                    "options": [
+                        "img_beginner",
+                        "img_mastery",
+                        "img_learning"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "type": "listen_select",
+                    "instruction": "Listen and select",
+                    "audio": "audio_fluent",
+                    "options": [
+                        "Proficiency",
+                        "Fluent",
+                        "Native-like"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "type": "tap_pairs",
+                    "instruction": "Match the pairs",
+                    "pairs": [
+                        {
+                            "image": "img_fluent",
+                            "word": "Fluent"
+                        },
+                        {
+                            "image": "img_proficiency",
+                            "word": "Proficiency"
+                        },
+                        {
+                            "image": "img_mastery",
+                            "word": "Mastery"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

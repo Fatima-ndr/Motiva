@@ -1,0 +1,51 @@
+{
+    "skills_id": "writing",
+    "name": "Writing",
+    "exercises": [
+        {
+            "type": "order_words",
+            "instruction": "Translate this sentence",
+            "sentence": "I have one apple.",
+            "words": [
+                "have",
+                "I",
+                "apple",
+                "one"
+            ],
+            "answer": [
+                1,
+                0,
+                3,
+                2
+            ]
+        },
+        {
+            "type": "fill_blank",
+            "instruction": "Write the missing word",
+            "sentence": "My ___ is a doctor.",
+            "options": [
+                "father",
+                "cat",
+                "blue"
+            ],
+            "answer": 0
+        },
+        {
+            "type": "order_words",
+            "instruction": "Form a sentence",
+            "sentence": "The cat is sleeping.",
+            "words": [
+                "cat",
+                "The",
+                "sleeping",
+                "is"
+            ],
+            "answer": [
+                1,
+                0,
+                3,
+                2
+            ]
+        }
+    ]
+}

@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background">
+
+    <!-- Header: Close + Progress -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="16dp">
+
+        <ImageButton
+            android:id="@+id/btn_close"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/ic_close"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            app:tint="@color/text_secondary"/>
+
+        <ProgressBar
+            android:id="@+id/progress_bar_lesson"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:progressDrawable="@drawable/bg_progress_bar_rounded"
+            android:minHeight="12dp"
+            android:progress="0"
+            android:max="100"/>
+            
+        <TextView
+            android:id="@+id/tv_xp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="💎 0"
+            android:textColor="#2196F3"
+            android:textStyle="bold"
+            android:textSize="16sp"/>
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+        
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <!-- Instruction -->
+            <TextView
+                android:id="@+id/tv_instruction"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Instruction goes here"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="@color/text_primary"
+                android:layout_marginBottom="32dp"/>
+
+            <!-- Dynamic Content Container -->
+            <FrameLayout
+                android:id="@+id/container_exercise_content"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+                
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Footer: Check Button -->
+    <LinearLayout
+        android:id="@+id/layout_footer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:background="#FFFFFF"
+        android:elevation="8dp">
+
+        <Button
+            android:id="@+id/btn_action"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="CHECK"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:paddingVertical="14dp"
+            android:backgroundTint="#58CC02"
+            app:cornerRadius="12dp"/>
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,39 @@
+{
+  "skills_id": "listening",
+  "name": "Listening",
+  "exercises": [
+    {
+      "type": "listen_select",
+      "instruction": "What do you hear?",
+      "audio": "audio_hello",
+      "options": [
+        "Hello",
+        "Goodbye",
+        "Morning"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "listen_select",
+      "instruction": "Listen and select the word",
+      "audio": "audio_good_morning",
+      "options": [
+        "Good night",
+        "Good morning",
+        "Good evening"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "listen_select",
+      "instruction": "Which number is this?",
+      "audio": "audio_five",
+      "options": [
+        "Two",
+        "Five",
+        "Ten"
+      ],
+      "answer": 1
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#667eea</color>
+    <color name="primary_dark">#5a6fd8</color>
+    <color name="light_blue">#E3F2FD</color>
+    <color name="background">#F8F9FA</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="text_primary">#2C3E50</color>
+    <color name="text_secondary">#7F8C8D</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="card_stroke">#E0E0E0</color>
+    <color name="error">#B00020</color>
+    
+    <!-- Dashboard Pastel Colors -->
+    <color name="pastel_blue">#E3F2FD</color>
+    <color name="pastel_purple">#F3E5F5</color>
+    <color name="pastel_pink">#FCE4EC</color>
+    <color name="pastel_orange">#FFF3E0</color>
+    <color name="pastel_green">#E8F5E9</color>
+    <color name="pastel_yellow">#FFFDE7</color>
+    <color name="pastel_turquoise">#48E6C2</color>
+    <color name="card_surface">#FFFFFF</color>
+    
+    <!-- Dashboard Specific (Aligned) -->
+    <color name="dashboard_header_bg">@color/primary</color>
+    <color name="dashboard_card_bg">@color/white</color>
+</resources>

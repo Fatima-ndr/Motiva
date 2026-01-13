@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    
+    <!-- Background circle -->
+    <path
+        android:fillColor="#667eea"
+        android:pathData="M60,10 A50,50 0 1,1 60,110 A50,50 0 1,1 60,10 Z"/>
+    
+    <!-- Graduation cap base (white) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M35,55 L60,45 L85,55 L85,70 L60,80 L35,70 Z"/>
+    
+    <!-- Graduation cap top (white) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,50 L60,38 L90,50 L60,62 Z"/>
+    
+    <!-- Tassel (white) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M90,50 L92,55 L90,60 L88,55 Z"/>
+    
+</vector>

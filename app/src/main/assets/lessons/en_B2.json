@@ -1,0 +1,370 @@
+{
+    "level": "B2",
+    "levelName": "Upper Intermediate",
+    "lessons": [
+        {
+            "id": "b2_1",
+            "title": "Conditionals",
+            "icon": "🔀",
+            "description": "If... then...",
+            "xp": 25,
+            "exercises": [
+                {
+                    "type": "learn",
+                    "word": "If I had",
+                    "image": "img_dream",
+                    "audio": "audio_if_i_had",
+                    "sentence": "If I had money, I would travel."
+                },
+                {
+                    "type": "learn",
+                    "word": "Would",
+                    "image": "img_imagine",
+                    "audio": "audio_would",
+                    "sentence": "I would buy a house."
+                },
+                {
+                    "type": "learn",
+                    "word": "Could",
+                    "image": "img_possibility",
+                    "audio": "audio_could",
+                    "sentence": "You could try again."
+                },
+                {
+                    "type": "learn",
+                    "word": "Unless",
+                    "image": "img_unless",
+                    "audio": "audio_unless",
+                    "sentence": "Unless you hurry, you'll be late."
+                },
+                {
+                    "type": "fill_blank",
+                    "instruction": "Complete: If I ___ rich, I would travel.",
+                    "sentence": "If I ___ rich, I would travel.",
+                    "options": [
+                        "am",
+                        "was",
+                        "were"
+                    ],
+                    "answer": 2
+                },
+                {
+                    "type": "listen_select",
+                    "instruction": "Listen and select",
+                    "audio": "audio_would",
+                    "options": [
+                        "Will",
+                        "Would",
+                        "Could"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "id": "b2_2",
+            "title": "Passive Voice",
+            "icon": "🔄",
+            "description": "It was done...",
+            "xp": 25,
+            "exercises": [
+                {
+                    "type": "learn",
+                    "word": "Was built",
+                    "image": "img_building",
+                    "audio": "audio_was_built",
+                    "sentence": "The house was built in 1990."
+                },
+                {
+                    "type": "learn",
+                    "word": "Is spoken",
+                    "image": "img_speaking",
+                    "audio": "audio_is_spoken",
+                    "sentence": "English is spoken worldwide."
+                },
+                {
+                    "type": "learn",
+                    "word": "Was written",
+                    "image": "img_writing",
+                    "audio": "audio_was_written",
+                    "sentence": "This book was written by..."
+                },
+                {
+                    "type": "learn",
+                    "word": "Has been",
+                    "image": "img_completed",
+                    "audio": "audio_has_been",
+                    "sentence": "The work has been completed."
+                },
+                {
+                    "type": "fill_blank",
+                    "instruction": "Complete: The letter ___ sent yesterday.",
+                    "sentence": "The letter ___ sent yesterday.",
+                    "options": [
+                        "is",
+                        "was",
+                        "has"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "type": "listen_select",
+                    "instruction": "Listen and select",
+                    "audio": "audio_is_spoken",
+                    "options": [
+                        "Is spoken",
+                        "Was spoken",
+                        "Has spoken"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "id": "b2_3",
+            "title": "Reported Speech",
+            "icon": "💬",
+            "description": "He said that...",
+            "xp": 25,
+            "exercises": [
+                {
+                    "type": "learn",
+                    "word": "Said",
+                    "image": "img_said",
+                    "audio": "audio_said",
+                    "sentence": "He said he was tired."
+                },
+                {
+                    "type": "learn",
+                    "word": "Told",
+                    "image": "img_told",
+                    "audio": "audio_told",
+                    "sentence": "She told me to wait."
+                },
+                {
+                    "type": "learn",
+                    "word": "Asked",
+                    "image": "img_asked",
+                    "audio": "audio_asked",
+                    "sentence": "He asked where I lived."
+                },
+                {
+                    "type": "learn",
+                    "word": "Wondered",
+                    "image": "img_wondered",
+                    "audio": "audio_wondered",
+                    "sentence": "She wondered if I was coming."
+                },
+                {
+                    "type": "fill_blank",
+                    "instruction": "'I am happy' → She said she ___ happy.",
+                    "sentence": "She said she ___ happy.",
+                    "options": [
+                        "is",
+                        "was",
+                        "were"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "type": "listen_select",
+                    "instruction": "Listen and select",
+                    "audio": "audio_told",
+                    "options": [
+                        "Said",
+                        "Told",
+                        "Asked"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "id": "b2_4",
+            "title": "Phrasal Verbs",
+            "icon": "🔗",
+            "description": "Common expressions",
+            "xp": 25,
+            "exercises": [
+                {
+                    "type": "learn",
+                    "word": "Give up",
+                    "image": "img_give_up",
+                    "audio": "audio_give_up",
+                    "sentence": "Don't give up!"
+                },
+                {
+                    "type": "learn",
+                    "word": "Look after",
+                    "image": "img_look_after",
+                    "audio": "audio_look_after",
+                    "sentence": "Look after your health."
+                },
+                {
+                    "type": "learn",
+                    "word": "Turn off",
+                    "image": "img_turn_off",
+                    "audio": "audio_turn_off",
+                    "sentence": "Turn off the lights."
+                },
+                {
+                    "type": "learn",
+                    "word": "Get up",
+                    "image": "img_get_up",
+                    "audio": "audio_get_up",
+                    "sentence": "I get up at 7 AM."
+                },
+                {
+                    "type": "match_image",
+                    "instruction": "What does this mean?",
+                    "word": "Give up",
+                    "audio": "audio_give_up",
+                    "options": [
+                        "img_continue",
+                        "img_give_up",
+                        "img_try"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "type": "fill_blank",
+                    "instruction": "Complete: Please ___ the TV.",
+                    "sentence": "Please ___ the TV.",
+                    "options": [
+                        "turn off",
+                        "turn in",
+                        "turn up"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "id": "b2_5",
+            "title": "Business",
+            "icon": "💼",
+            "description": "Professional vocabulary",
+            "xp": 25,
+            "exercises": [
+                {
+                    "type": "learn",
+                    "word": "Deadline",
+                    "image": "img_deadline",
+                    "audio": "audio_deadline",
+                    "sentence": "The deadline is tomorrow."
+                },
+                {
+                    "type": "learn",
+                    "word": "Contract",
+                    "image": "img_contract",
+                    "audio": "audio_contract",
+                    "sentence": "Sign the contract."
+                },
+                {
+                    "type": "learn",
+                    "word": "Proposal",
+                    "image": "img_proposal",
+                    "audio": "audio_proposal",
+                    "sentence": "Send the proposal."
+                },
+                {
+                    "type": "learn",
+                    "word": "Schedule",
+                    "image": "img_schedule",
+                    "audio": "audio_schedule",
+                    "sentence": "Check the schedule."
+                },
+                {
+                    "type": "match_image",
+                    "instruction": "What is this?",
+                    "word": "Contract",
+                    "audio": "audio_contract",
+                    "options": [
+                        "img_deadline",
+                        "img_contract",
+                        "img_proposal"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "type": "listen_select",
+                    "instruction": "Listen and select",
+                    "audio": "audio_deadline",
+                    "options": [
+                        "Schedule",
+                        "Deadline",
+                        "Contract"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "id": "b2_6",
+            "title": "Travel",
+            "icon": "✈️",
+            "description": "At the airport",
+            "xp": 30,
+            "exercises": [
+                {
+                    "type": "learn",
+                    "word": "Boarding pass",
+                    "image": "img_boarding_pass",
+                    "audio": "audio_boarding_pass",
+                    "sentence": "Show your boarding pass."
+                },
+                {
+                    "type": "learn",
+                    "word": "Gate",
+                    "image": "img_gate",
+                    "audio": "audio_gate",
+                    "sentence": "Go to gate 12."
+                },
+                {
+                    "type": "learn",
+                    "word": "Luggage",
+                    "image": "img_luggage",
+                    "audio": "audio_luggage",
+                    "sentence": "Collect your luggage."
+                },
+                {
+                    "type": "learn",
+                    "word": "Delayed",
+                    "image": "img_delayed",
+                    "audio": "audio_delayed",
+                    "sentence": "The flight is delayed."
+                },
+                {
+                    "type": "match_image",
+                    "instruction": "What is this?",
+                    "word": "Luggage",
+                    "audio": "audio_luggage",
+                    "options": [
+                        "img_gate",
+                        "img_luggage",
+                        "img_boarding_pass"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "type": "tap_pairs",
+                    "instruction": "Match the pairs",
+                    "pairs": [
+                        {
+                            "image": "img_boarding_pass",
+                            "word": "Boarding pass"
+                        },
+                        {
+                            "image": "img_gate",
+                            "word": "Gate"
+                        },
+                        {
+                            "image": "img_luggage",
+                            "word": "Luggage"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

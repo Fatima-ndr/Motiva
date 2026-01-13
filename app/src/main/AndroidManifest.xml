@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Permissions يجب أن تكون هنا -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+
+    <application
+        android:name=".MotivApp"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/logo_motiva"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/logo_motiva"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Motiva"
+        tools:targetApi="31">
+
+        <activity
+            android:name=".Activities.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.Motiva.NoActionBar">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".Activities.MainActivity" />
+        <activity android:name=".Activities.LoginActivity" />
+        <activity android:name=".Activities.SignUpActivity" />
+        <activity android:name=".Activities.ForgotPasswordActivity" />
+        <activity android:name=".Activities.WelcomeActivity" />
+        <activity android:name=".Activities.LanguageSelectionActivity" />
+        <activity android:name=".Activities.LearningGoalActivity" />
+        <activity android:name=".Activities.TimeAvailabilityActivity" />
+        <activity android:name=".Activities.SkillsFocusActivity" />
+        <activity android:name=".Activities.ExperienceLevelActivity" />
+        <activity android:name=".Activities.LanguageAssessmentActivity" />
+        <activity android:name=".Activities.LearningPathResultActivity" />
+        <activity android:name=".Activities.DailyReminderActivity" />
+
+        <!-- UI Package Activities -->
+        <activity android:name="com.motiva.ui.DashboardActivity" />
+        <activity android:name="com.motiva.ui.ProfileActivity" />
+        <activity android:name="com.motiva.ui.EditProfileActivity" />
+        <activity android:name="com.motiva.ui.SettingsActivity" />
+        <activity android:name="com.motiva.ui.ChangePasswordActivity" />
+        <activity android:name="com.motiva.ui.SkillsActivity" />
+        <activity android:name="com.motiva.ui.LeaderboardActivity" />
+        <activity android:name="com.motiva.ui.LessonsListActivity" />
+        <activity android:name="com.motiva.ui.NotificationActivity" />
+
+        <activity android:name="com.motiva.ui.ChatActivity" />
+        <activity android:name="com.motiva.ui.LessonActivity" />
+        <activity android:name="com.motiva.ui.QuizActivity" />
+        <activity android:name="com.motiva.ui.GameActivity" />
+
+
+    </application>
+
+</manifest>

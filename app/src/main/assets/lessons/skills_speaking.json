@@ -1,0 +1,24 @@
+{
+    "skills_id": "speaking",
+    "name": "Speaking",
+    "exercises": [
+        {
+            "type": "speak",
+            "instruction": "Say 'Hello'",
+            "sentence": "Hello",
+            "audio": "audio_hello"
+        },
+        {
+            "type": "speak",
+            "instruction": "Say 'Good Morning' loudly",
+            "sentence": "Good Morning",
+            "audio": "audio_good_morning"
+        },
+        {
+            "type": "speak",
+            "instruction": "Say 'One, Two, Three'",
+            "sentence": "One, Two, Three",
+            "audio": "audio_three"
+        }
+    ]
+}

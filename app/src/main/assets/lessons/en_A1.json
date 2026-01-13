@@ -1,0 +1,486 @@
+{
+  "level": "A1",
+  "levelName": "Beginner",
+  "lessons": [
+    {
+      "id": "a1_1",
+      "title": "Greetings",
+      "icon": "👋",
+      "description": "Learn to say hello and goodbye",
+      "xp": 10,
+      "exercises": [
+        {
+          "type": "learn",
+          "word": "Hello",
+          "image": "img_hello",
+          "audio": "audio_hello",
+          "sentence": "Hello! How are you?"
+        },
+        {
+          "type": "learn",
+          "word": "Goodbye",
+          "image": "img_goodbye",
+          "audio": "audio_goodbye",
+          "sentence": "Goodbye! See you later!"
+        },
+        {
+          "type": "learn",
+          "word": "Good morning",
+          "image": "img_morning",
+          "audio": "audio_good_morning",
+          "sentence": "Good morning, everyone!"
+        },
+        {
+          "type": "learn",
+          "word": "Good night",
+          "image": "img_night",
+          "audio": "audio_good_night",
+          "sentence": "Good night, sleep well!"
+        },
+        {
+          "type": "match_image",
+          "instruction": "Select the correct image",
+          "word": "Hello",
+          "audio": "audio_hello",
+          "options": [
+            "img_hello",
+            "img_goodbye",
+            "img_morning"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "match_image",
+          "instruction": "Select the correct image",
+          "word": "Goodbye",
+          "audio": "audio_goodbye",
+          "options": [
+            "img_morning",
+            "img_goodbye",
+            "img_hello"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "listen_select",
+          "instruction": "Listen and select the correct word",
+          "audio": "audio_good_morning",
+          "options": [
+            "Good night",
+            "Good morning",
+            "Goodbye"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Complete the sentence",
+          "sentence": "___, how are you?",
+          "options": [
+            "Goodbye",
+            "Hello",
+            "Night"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "a1_2",
+      "title": "Numbers",
+      "icon": "🔢",
+      "description": "Count from 1 to 10",
+      "xp": 10,
+      "exercises": [
+        {
+          "type": "learn",
+          "word": "One",
+          "image": "img_one",
+          "audio": "audio_one",
+          "sentence": "I have one apple."
+        },
+        {
+          "type": "learn",
+          "word": "Two",
+          "image": "img_two",
+          "audio": "audio_two",
+          "sentence": "Two birds are flying."
+        },
+        {
+          "type": "learn",
+          "word": "Three",
+          "image": "img_three",
+          "audio": "audio_three",
+          "sentence": "There are three cats."
+        },
+        {
+          "type": "learn",
+          "word": "Five",
+          "image": "img_five",
+          "audio": "audio_five",
+          "sentence": "I have five fingers."
+        },
+        {
+          "type": "learn",
+          "word": "Ten",
+          "image": "img_ten",
+          "audio": "audio_ten",
+          "sentence": "Count to ten!"
+        },
+        {
+          "type": "match_image",
+          "instruction": "How many apples?",
+          "word": "Three",
+          "audio": "audio_three",
+          "options": [
+            "img_one",
+            "img_three",
+            "img_five"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "listen_select",
+          "instruction": "Listen and select",
+          "audio": "audio_five",
+          "options": [
+            "Two",
+            "Five",
+            "Ten"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "order_words",
+          "instruction": "Put in order: smallest to largest",
+          "words": [
+            "Five",
+            "One",
+            "Three"
+          ],
+          "answer": [
+            1,
+            2,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a1_3",
+      "title": "Colors",
+      "icon": "🎨",
+      "description": "Learn basic colors",
+      "xp": 10,
+      "exercises": [
+        {
+          "type": "learn",
+          "word": "Red",
+          "image": "img_red",
+          "audio": "audio_red",
+          "sentence": "The apple is red."
+        },
+        {
+          "type": "learn",
+          "word": "Blue",
+          "image": "img_blue",
+          "audio": "audio_blue",
+          "sentence": "The sky is blue."
+        },
+        {
+          "type": "learn",
+          "word": "Green",
+          "image": "img_green",
+          "audio": "audio_green",
+          "sentence": "The grass is green."
+        },
+        {
+          "type": "learn",
+          "word": "Yellow",
+          "image": "img_yellow",
+          "audio": "audio_yellow",
+          "sentence": "The sun is yellow."
+        },
+        {
+          "type": "match_image",
+          "instruction": "What color is the sky?",
+          "word": "Blue",
+          "audio": "audio_blue",
+          "options": [
+            "img_red",
+            "img_blue",
+            "img_green"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "tap_pairs",
+          "instruction": "Match the pairs",
+          "pairs": [
+            {
+              "image": "img_red",
+              "word": "Red"
+            },
+            {
+              "image": "img_blue",
+              "word": "Blue"
+            },
+            {
+              "image": "img_green",
+              "word": "Green"
+            }
+          ]
+        },
+        {
+          "type": "listen_select",
+          "instruction": "Listen and select",
+          "audio": "audio_yellow",
+          "options": [
+            "Red",
+            "Blue",
+            "Yellow"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "a1_4",
+      "title": "Family",
+      "icon": "👨‍👩‍👧‍👦",
+      "description": "Meet the family",
+      "xp": 10,
+      "exercises": [
+        {
+          "type": "learn",
+          "word": "Mother",
+          "image": "img_mother",
+          "audio": "audio_mother",
+          "sentence": "This is my mother."
+        },
+        {
+          "type": "learn",
+          "word": "Father",
+          "image": "img_father",
+          "audio": "audio_father",
+          "sentence": "My father is tall."
+        },
+        {
+          "type": "learn",
+          "word": "Sister",
+          "image": "img_sister",
+          "audio": "audio_sister",
+          "sentence": "I have one sister."
+        },
+        {
+          "type": "learn",
+          "word": "Brother",
+          "image": "img_brother",
+          "audio": "audio_brother",
+          "sentence": "My brother likes football."
+        },
+        {
+          "type": "match_image",
+          "instruction": "Who is this?",
+          "word": "Mother",
+          "audio": "audio_mother",
+          "options": [
+            "img_father",
+            "img_mother",
+            "img_sister"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Complete the sentence",
+          "sentence": "My ___ is my mother's husband.",
+          "options": [
+            "Sister",
+            "Father",
+            "Brother"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "listen_select",
+          "instruction": "Listen and select",
+          "audio": "audio_brother",
+          "options": [
+            "Sister",
+            "Brother",
+            "Father"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "a1_5",
+      "title": "Food",
+      "icon": "🍕",
+      "description": "Learn food vocabulary",
+      "xp": 10,
+      "exercises": [
+        {
+          "type": "learn",
+          "word": "Apple",
+          "image": "img_apple",
+          "audio": "audio_apple",
+          "sentence": "I eat an apple."
+        },
+        {
+          "type": "learn",
+          "word": "Bread",
+          "image": "img_bread",
+          "audio": "audio_bread",
+          "sentence": "Bread is delicious."
+        },
+        {
+          "type": "learn",
+          "word": "Water",
+          "image": "img_water",
+          "audio": "audio_water",
+          "sentence": "I drink water."
+        },
+        {
+          "type": "learn",
+          "word": "Milk",
+          "image": "img_milk",
+          "audio": "audio_milk",
+          "sentence": "The milk is white."
+        },
+        {
+          "type": "match_image",
+          "instruction": "Select the correct image",
+          "word": "Apple",
+          "audio": "audio_apple",
+          "options": [
+            "img_bread",
+            "img_apple",
+            "img_water"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "tap_pairs",
+          "instruction": "Match the pairs",
+          "pairs": [
+            {
+              "image": "img_apple",
+              "word": "Apple"
+            },
+            {
+              "image": "img_bread",
+              "word": "Bread"
+            },
+            {
+              "image": "img_water",
+              "word": "Water"
+            }
+          ]
+        },
+        {
+          "type": "listen_select",
+          "instruction": "Listen and select",
+          "audio": "audio_milk",
+          "options": [
+            "Water",
+            "Bread",
+            "Milk"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "a1_6",
+      "title": "Animals",
+      "icon": "🐶",
+      "description": "Learn animal names",
+      "xp": 15,
+      "exercises": [
+        {
+          "type": "learn",
+          "word": "Dog",
+          "image": "img_dog",
+          "audio": "audio_dog",
+          "sentence": "The dog is running."
+        },
+        {
+          "type": "learn",
+          "word": "Cat",
+          "image": "img_cat",
+          "audio": "audio_cat",
+          "sentence": "The cat is sleeping."
+        },
+        {
+          "type": "learn",
+          "word": "Bird",
+          "image": "img_bird",
+          "audio": "audio_bird",
+          "sentence": "The bird can fly."
+        },
+        {
+          "type": "learn",
+          "word": "Fish",
+          "image": "img_fish",
+          "audio": "audio_fish",
+          "sentence": "The fish swims in water."
+        },
+        {
+          "type": "match_image",
+          "instruction": "What animal is this?",
+          "word": "Cat",
+          "audio": "audio_cat",
+          "options": [
+            "img_dog",
+            "img_cat",
+            "img_bird"
+          ],
+          "answer": 1
+        },
+        {
+          "type": "listen_select",
+          "instruction": "Listen and select",
+          "audio": "audio_bird",
+          "options": [
+            "Dog",
+            "Fish",
+            "Bird"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Complete the sentence",
+          "sentence": "The ___ can fly.",
+          "options": [
+            "Dog",
+            "Fish",
+            "Bird"
+          ],
+          "answer": 2
+        },
+        {
+          "type": "tap_pairs",
+          "instruction": "Match the pairs",
+          "pairs": [
+            {
+              "image": "img_dog",
+              "word": "Dog"
+            },
+            {
+              "image": "img_cat",
+              "word": "Cat"
+            },
+            {
+              "image": "img_fish",
+              "word": "Fish"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

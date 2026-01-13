@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:paddingTop="32dp">
+
+    <TextView
+        android:id="@+id/tv_sentence"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Sentence to speak"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_primary"
+        android:gravity="center"
+        android:layout_marginBottom="48dp"/>
+
+    <ImageButton
+        android:id="@+id/btn_mic"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:src="@drawable/ic_skill_speaking"
+        android:background="@drawable/bg_circle_solid"
+        android:backgroundTint="@color/primary"
+        android:tint="@color/white"
+        android:scaleType="centerInside"
+        android:padding="32dp"
+        android:elevation="6dp"
+        android:layout_marginBottom="24dp"/>
+
+    <TextView
+        android:id="@+id/tv_mic_status"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tap to speak"
+        android:textColor="@color/text_secondary"
+        android:layout_marginBottom="32dp"/>
+
+    <Button
+        android:id="@+id/btn_listen_example"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Listen"
+        style="@style/Widget.MaterialComponents.Button.TextButton"
+        android:textColor="@color/primary"
+        android:drawableStart="@drawable/ic_volume_up"
+        android:drawableTint="@color/primary"/>
+
+</LinearLayout>

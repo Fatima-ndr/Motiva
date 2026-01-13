@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Motiva</string>
+    <string name="welcome_message">Welcome to Motiva</string>
+    <string name="welcome_subtitle">Learn new languages effectively</string>
+    <string name="login">LOGIN</string>
+    <string name="signup">SIGN UP</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="name">Name</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="next">Continue</string>
+    <string name="finish">Finish</string>
+    <string name="select_native_language">What is your native language?</string>
+    <string name="select_target_language">Which language do you want to learn?</string>
+    <string name="select_goal">Why are you learning this language?</string>
+
+    <string name="select_skills">Which skills do you want to focus on?</string>
+    <string name="select_level">How do you assess your current level?</string>
+    <string name="start_assessment">Start Assessment</string>
+    <string name="assessment_title">Language Assessment</string>
+    <string name="result_title">Your Learning Path</string>
+    <string name="recommended_level">Recommended Level</string>
+    <string name="start_learning">Start Learning</string>
+    <string name="assessment_instruction">Select the words you know:</string>
+    <string name="assessment_result_details">Based on your assessment, we recommend starting with Level %1$s to strengthen your foundations.</string>
+    <string name="learning_path_saved">Learning Path Saved!</string>
+    <string name="error_saving_path">Error saving path</string>
+
+    <!-- Missing Translations -->
+    <string name="please_select_language">Please select a language</string>
+    <string name="login_success">Login Successful</string>
+    <string name="invalid_email_password">Invalid Email or Password</string>
+    <string name="fill_all_fields">Please fill all fields</string>
+    <string name="user_exists">User already exists</string>
+    <string name="registration_success">Registration Successful</string>
+    <string name="registration_failed">Registration Failed</string>
+    <string name="passwords_mismatch">Passwords do not match</string>
+    <string name="enter_email">Please enter your email</string>
+    <string name="reset_link_sent">Reset link sent to </string>
+    
+    <string name="goal_travel">Travel</string>
+    <string name="goal_work">Work</string>
+    <string name="goal_studies">Studies</string>
+    <string name="goal_culture">Culture</string>
+    <string name="please_select_goal">Please select a goal</string>
+    
+    <string name="select_time">What daily goal do you want to achieve?</string>
+    <string name="time_10_min">10 min / day</string>
+    <string name="time_15_min">15 min / day</string>
+    <string name="time_30_min">30 min / day</string>
+    <string name="time_1_hour">1 hour / day</string>
+    <string name="please_select_time">Please select your daily goal</string>
+    
+    <string name="select_reminder_time">At what time do you want to start your daily practice?</string>
+    <string name="set_reminder">Set Reminder</string>
+    
+    <string name="skill_writing">Writing</string>
+    <string name="skill_listening">Listening</string>
+    <string name="skill_speaking">Speaking</string>
+    <string name="skill_reading">Reading</string>
+    <string name="please_select_skill">Please select a skill</string>
+    
+    <string name="level_beginner">Beginner</string>
+    <string name="level_intermediate">Intermediate</string>
+    <string name="level_advanced">Advanced</string>
+    <string name="please_select_level">Please select your estimated level</string>
+
+    <!-- Dashboard Strings -->
+    <string name="welcome_user">Welcome, %1$s 👋</string>
+    <string name="lets_learn">Let\'s learn something new!</string>
+    <string name="continue_lesson">Continue your Lesson</string>
+    <string name="continue_action">Continue</string>
+    <string name="your_progress">Your Progress</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="action_lessons">Lessons</string>
+    <string name="action_listening">Listening</string>
+    <string name="action_speaking">Speaking</string>
+    <string name="action_flashcards">Flashcards</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_lessons">Lessons</string>
+    <string name="nav_ai_chat">AI Chat</string>
+    <string name="nav_profile">Profile</string>
+    
+    <!-- Language Names -->
+    <string name="lang_french">French</string>
+    <string name="lang_english">English</string>
+    <string name="lang_arabic">Arabic</string>
+
+    <!-- Assessment Stages -->
+    <string name="assessment_stage_1">A1-A2 Beginner Level</string>
+    <string name="assessment_stage_2">B1-B2 Intermediate Level</string>
+    <string name="assessment_stage_3">C1-C2 Advanced Level</string>
+
+    <string-array name="words_a1_a2">
+        <item>apple</item>
+        <item>water</item>
+        <item>house</item>
+        <item>family</item>
+        <item>sun</item>
+        <item>book</item>
+        <item>chair</item>
+        <item>table</item>
+        <item>dog</item>
+        <item>cat</item>
+        <item>food</item>
+        <item>milk</item>
+        <item>run</item>
+        <item>go</item>
+        <item>small</item>
+        <item>big</item>
+        <item>blue</item>
+    </string-array>
+
+    <string-array name="words_b1_b2">
+        <item>improve</item>
+        <item>challenge</item>
+        <item>environment</item>
+        <item>decision</item>
+        <item>experience</item>
+        <item>purpose</item>
+        <item>solution</item>
+        <item>increase</item>
+        <item>reduce</item>
+        <item>describe</item>
+        <item>protect</item>
+        <item>culture</item>
+        <item>opinion</item>
+        <item>memory</item>
+        <item>creative</item>
+        <item>energy</item>
+        <item>responsible</item>
+    </string-array>
+
+    <string-array name="words_c1_c2">
+        <item>nevertheless</item>
+        <item>significant</item>
+        <item>complexity</item>
+        <item>interpretation</item>
+        <item>phenomenon</item>
+        <item>hypothesis</item>
+        <item>evaluation</item>
+        <item>perspective</item>
+        <item>sustainable</item>
+        <item>transformation</item>
+        <item>integration</item>
+        <item>analytical</item>
+        <item>innovation</item>
+        <item>inference</item>
+        <item>implementation</item>
+        <item>contextual</item>
+        <item>coherence</item>
+    </string-array>
+</resources>

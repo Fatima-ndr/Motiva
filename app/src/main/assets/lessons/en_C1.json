@@ -1,0 +1,366 @@
+{
+    "level": "C1",
+    "levelName": "Advanced",
+    "lessons": [
+        {
+            "id": "c1_1",
+            "title": "Advanced Grammar",
+            "icon": "📖",
+            "description": "Complex structures",
+            "xp": 30,
+            "exercises": [
+                {
+                    "type": "learn",
+                    "word": "Had I known",
+                    "image": "img_regret",
+                    "audio": "audio_had_i_known",
+                    "sentence": "Had I known, I would have helped."
+                },
+                {
+                    "type": "learn",
+                    "word": "No sooner...than",
+                    "image": "img_immediately",
+                    "audio": "audio_no_sooner",
+                    "sentence": "No sooner had I arrived than it rained."
+                },
+                {
+                    "type": "learn",
+                    "word": "Not only...but also",
+                    "image": "img_both",
+                    "audio": "audio_not_only",
+                    "sentence": "Not only did he win, but also broke the record."
+                },
+                {
+                    "type": "learn",
+                    "word": "Were it not for",
+                    "image": "img_thanks_to",
+                    "audio": "audio_were_it_not",
+                    "sentence": "Were it not for you, I'd be lost."
+                },
+                {
+                    "type": "fill_blank",
+                    "instruction": "Complete the inversion",
+                    "sentence": "___ I known earlier, I would have acted.",
+                    "options": [
+                        "If",
+                        "Had",
+                        "Have"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "type": "listen_select",
+                    "instruction": "Listen and select",
+                    "audio": "audio_no_sooner",
+                    "options": [
+                        "Had I known",
+                        "No sooner",
+                        "Not only"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "id": "c1_2",
+            "title": "Idioms",
+            "icon": "🎭",
+            "description": "Common expressions",
+            "xp": 30,
+            "exercises": [
+                {
+                    "type": "learn",
+                    "word": "Break a leg",
+                    "image": "img_good_luck",
+                    "audio": "audio_break_a_leg",
+                    "sentence": "Break a leg at your interview!"
+                },
+                {
+                    "type": "learn",
+                    "word": "Piece of cake",
+                    "image": "img_easy",
+                    "audio": "audio_piece_of_cake",
+                    "sentence": "The test was a piece of cake."
+                },
+                {
+                    "type": "learn",
+                    "word": "Hit the nail on the head",
+                    "image": "img_exactly_right",
+                    "audio": "audio_hit_nail",
+                    "sentence": "You hit the nail on the head."
+                },
+                {
+                    "type": "learn",
+                    "word": "Under the weather",
+                    "image": "img_sick",
+                    "audio": "audio_under_weather",
+                    "sentence": "I'm feeling under the weather."
+                },
+                {
+                    "type": "match_image",
+                    "instruction": "What does this idiom mean?",
+                    "word": "Piece of cake",
+                    "audio": "audio_piece_of_cake",
+                    "options": [
+                        "img_hard",
+                        "img_easy",
+                        "img_food"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "type": "fill_blank",
+                    "instruction": "What do you say for good luck?",
+                    "sentence": "___ at your performance!",
+                    "options": [
+                        "Break a leg",
+                        "Hit the nail",
+                        "Piece of cake"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "id": "c1_3",
+            "title": "Formal Writing",
+            "icon": "✍️",
+            "description": "Professional emails",
+            "xp": 30,
+            "exercises": [
+                {
+                    "type": "learn",
+                    "word": "I am writing to",
+                    "image": "img_formal_email",
+                    "audio": "audio_i_am_writing",
+                    "sentence": "I am writing to inquire about..."
+                },
+                {
+                    "type": "learn",
+                    "word": "With reference to",
+                    "image": "img_reference",
+                    "audio": "audio_with_reference",
+                    "sentence": "With reference to your email..."
+                },
+                {
+                    "type": "learn",
+                    "word": "I look forward to",
+                    "image": "img_anticipation",
+                    "audio": "audio_look_forward",
+                    "sentence": "I look forward to hearing from you."
+                },
+                {
+                    "type": "learn",
+                    "word": "Yours faithfully",
+                    "image": "img_signature",
+                    "audio": "audio_yours_faithfully",
+                    "sentence": "Yours faithfully, John Smith"
+                },
+                {
+                    "type": "fill_blank",
+                    "instruction": "Complete the formal ending",
+                    "sentence": "I ___ hearing from you.",
+                    "options": [
+                        "wait for",
+                        "look forward to",
+                        "hope to"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "type": "listen_select",
+                    "instruction": "Listen and select",
+                    "audio": "audio_with_reference",
+                    "options": [
+                        "I am writing to",
+                        "With reference to",
+                        "Yours faithfully"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "id": "c1_4",
+            "title": "Debate",
+            "icon": "🎤",
+            "description": "Argumentation skills",
+            "xp": 30,
+            "exercises": [
+                {
+                    "type": "learn",
+                    "word": "On the one hand",
+                    "image": "img_perspective1",
+                    "audio": "audio_on_one_hand",
+                    "sentence": "On the one hand, it's expensive."
+                },
+                {
+                    "type": "learn",
+                    "word": "On the other hand",
+                    "image": "img_perspective2",
+                    "audio": "audio_on_other_hand",
+                    "sentence": "On the other hand, it's durable."
+                },
+                {
+                    "type": "learn",
+                    "word": "Furthermore",
+                    "image": "img_addition",
+                    "audio": "audio_furthermore",
+                    "sentence": "Furthermore, studies show..."
+                },
+                {
+                    "type": "learn",
+                    "word": "In conclusion",
+                    "image": "img_conclusion",
+                    "audio": "audio_in_conclusion",
+                    "sentence": "In conclusion, I believe..."
+                },
+                {
+                    "type": "fill_blank",
+                    "instruction": "Add a contrasting point",
+                    "sentence": "___, the cost is high.",
+                    "options": [
+                        "Furthermore",
+                        "However",
+                        "Also"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "type": "order_words",
+                    "instruction": "Order for a conclusion",
+                    "words": [
+                        "In conclusion",
+                        "Furthermore",
+                        "On the one hand"
+                    ],
+                    "answer": [
+                        2,
+                        1,
+                        0
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "c1_5",
+            "title": "Academic English",
+            "icon": "🎓",
+            "description": "Research vocabulary",
+            "xp": 30,
+            "exercises": [
+                {
+                    "type": "learn",
+                    "word": "Hypothesis",
+                    "image": "img_hypothesis",
+                    "audio": "audio_hypothesis",
+                    "sentence": "The hypothesis was proven correct."
+                },
+                {
+                    "type": "learn",
+                    "word": "Evidence",
+                    "image": "img_evidence",
+                    "audio": "audio_evidence",
+                    "sentence": "The evidence suggests..."
+                },
+                {
+                    "type": "learn",
+                    "word": "Analysis",
+                    "image": "img_analysis",
+                    "audio": "audio_analysis",
+                    "sentence": "The analysis shows clear trends."
+                },
+                {
+                    "type": "learn",
+                    "word": "Conclusion",
+                    "image": "img_research_conclusion",
+                    "audio": "audio_conclusion",
+                    "sentence": "The conclusion is clear."
+                },
+                {
+                    "type": "match_image",
+                    "instruction": "What does this represent?",
+                    "word": "Evidence",
+                    "audio": "audio_evidence",
+                    "options": [
+                        "img_hypothesis",
+                        "img_evidence",
+                        "img_conclusion"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "type": "listen_select",
+                    "instruction": "Listen and select",
+                    "audio": "audio_hypothesis",
+                    "options": [
+                        "Hypothesis",
+                        "Evidence",
+                        "Analysis"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "id": "c1_6",
+            "title": "Media & News",
+            "icon": "📰",
+            "description": "News vocabulary",
+            "xp": 35,
+            "exercises": [
+                {
+                    "type": "learn",
+                    "word": "Breaking news",
+                    "image": "img_breaking_news",
+                    "audio": "audio_breaking_news",
+                    "sentence": "Breaking news: earthquake hits..."
+                },
+                {
+                    "type": "learn",
+                    "word": "Headline",
+                    "image": "img_headline",
+                    "audio": "audio_headline",
+                    "sentence": "The headline grabbed attention."
+                },
+                {
+                    "type": "learn",
+                    "word": "Source",
+                    "image": "img_source",
+                    "audio": "audio_source",
+                    "sentence": "Always check your sources."
+                },
+                {
+                    "type": "learn",
+                    "word": "Bias",
+                    "image": "img_bias",
+                    "audio": "audio_bias",
+                    "sentence": "Be aware of media bias."
+                },
+                {
+                    "type": "match_image",
+                    "instruction": "What is this?",
+                    "word": "Headline",
+                    "audio": "audio_headline",
+                    "options": [
+                        "img_source",
+                        "img_headline",
+                        "img_bias"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "type": "fill_blank",
+                    "instruction": "Complete: Always check your ___.",
+                    "sentence": "Always check your ___.",
+                    "options": [
+                        "bias",
+                        "sources",
+                        "headlines"
+                    ],
+                    "answer": 1
+                }
+            ]
+        }
+    ]
+}

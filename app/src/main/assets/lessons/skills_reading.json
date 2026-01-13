@@ -1,0 +1,43 @@
+{
+    "skills_id": "reading",
+    "name": "Reading",
+    "exercises": [
+        {
+            "type": "match_image",
+            "instruction": "Select correct image for 'Apple'",
+            "word": "Apple",
+            "audio": "audio_apple",
+            "options": [
+                "img_bread",
+                "img_apple",
+                "img_water"
+            ],
+            "answer": 1
+        },
+        {
+            "type": "fill_blank",
+            "instruction": "Complete the sentence",
+            "sentence": "The sky is ___.",
+            "options": [
+                "Red",
+                "Blue",
+                "Green"
+            ],
+            "answer": 1
+        },
+        {
+            "type": "tap_pairs",
+            "instruction": "Match the words and images",
+            "pairs": [
+                {
+                    "image": "img_cat",
+                    "word": "Cat"
+                },
+                {
+                    "image": "img_dog",
+                    "word": "Dog"
+                }
+            ]
+        }
+    ]
+}

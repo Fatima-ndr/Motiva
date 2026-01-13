@@ -1,0 +1,371 @@
+{
+    "level": "B1",
+    "levelName": "Intermediate",
+    "lessons": [
+        {
+            "id": "b1_1",
+            "title": "Experiences",
+            "icon": "✈️",
+            "description": "Talk about experiences",
+            "xp": 20,
+            "exercises": [
+                {
+                    "type": "learn",
+                    "word": "Have been",
+                    "image": "img_travel",
+                    "audio": "audio_have_been",
+                    "sentence": "I have been to Paris."
+                },
+                {
+                    "type": "learn",
+                    "word": "Have seen",
+                    "image": "img_movie",
+                    "audio": "audio_have_seen",
+                    "sentence": "I have seen that movie."
+                },
+                {
+                    "type": "learn",
+                    "word": "Have tried",
+                    "image": "img_food_new",
+                    "audio": "audio_have_tried",
+                    "sentence": "I have tried sushi."
+                },
+                {
+                    "type": "learn",
+                    "word": "Never",
+                    "image": "img_never",
+                    "audio": "audio_never",
+                    "sentence": "I have never skydived."
+                },
+                {
+                    "type": "fill_blank",
+                    "instruction": "Complete the sentence",
+                    "sentence": "I ___ been to London.",
+                    "options": [
+                        "has",
+                        "have",
+                        "had"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "type": "listen_select",
+                    "instruction": "Listen and select",
+                    "audio": "audio_have_seen",
+                    "options": [
+                        "Have been",
+                        "Have seen",
+                        "Have tried"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "id": "b1_2",
+            "title": "Comparisons",
+            "icon": "⚖️",
+            "description": "Compare things",
+            "xp": 20,
+            "exercises": [
+                {
+                    "type": "learn",
+                    "word": "Bigger",
+                    "image": "img_bigger",
+                    "audio": "audio_bigger",
+                    "sentence": "The elephant is bigger."
+                },
+                {
+                    "type": "learn",
+                    "word": "Faster",
+                    "image": "img_faster",
+                    "audio": "audio_faster",
+                    "sentence": "The car is faster."
+                },
+                {
+                    "type": "learn",
+                    "word": "More expensive",
+                    "image": "img_expensive",
+                    "audio": "audio_more_expensive",
+                    "sentence": "This is more expensive."
+                },
+                {
+                    "type": "learn",
+                    "word": "Better",
+                    "image": "img_better",
+                    "audio": "audio_better",
+                    "sentence": "This one is better."
+                },
+                {
+                    "type": "match_image",
+                    "instruction": "Which is bigger?",
+                    "word": "Bigger",
+                    "audio": "audio_bigger",
+                    "options": [
+                        "img_small",
+                        "img_bigger",
+                        "img_same"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "type": "fill_blank",
+                    "instruction": "Complete: This book is ___ than that one.",
+                    "sentence": "This book is ___ than that one.",
+                    "options": [
+                        "good",
+                        "better",
+                        "best"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "id": "b1_3",
+            "title": "Future Plans",
+            "icon": "🔮",
+            "description": "Talk about the future",
+            "xp": 20,
+            "exercises": [
+                {
+                    "type": "learn",
+                    "word": "Will",
+                    "image": "img_future",
+                    "audio": "audio_will",
+                    "sentence": "I will help you."
+                },
+                {
+                    "type": "learn",
+                    "word": "Going to",
+                    "image": "img_planning",
+                    "audio": "audio_going_to",
+                    "sentence": "I'm going to study."
+                },
+                {
+                    "type": "learn",
+                    "word": "Tomorrow",
+                    "image": "img_tomorrow",
+                    "audio": "audio_tomorrow",
+                    "sentence": "See you tomorrow."
+                },
+                {
+                    "type": "learn",
+                    "word": "Next week",
+                    "image": "img_calendar",
+                    "audio": "audio_next_week",
+                    "sentence": "I'll travel next week."
+                },
+                {
+                    "type": "fill_blank",
+                    "instruction": "Complete: I ___ visit my grandma.",
+                    "sentence": "I ___ visit my grandma.",
+                    "options": [
+                        "am going to",
+                        "went",
+                        "going"
+                    ],
+                    "answer": 0
+                },
+                {
+                    "type": "listen_select",
+                    "instruction": "Listen and select",
+                    "audio": "audio_will",
+                    "options": [
+                        "Will",
+                        "Would",
+                        "Was"
+                    ],
+                    "answer": 0
+                }
+            ]
+        },
+        {
+            "id": "b1_4",
+            "title": "Opinions",
+            "icon": "💭",
+            "description": "Express your views",
+            "xp": 20,
+            "exercises": [
+                {
+                    "type": "learn",
+                    "word": "I think",
+                    "image": "img_thinking",
+                    "audio": "audio_i_think",
+                    "sentence": "I think this is good."
+                },
+                {
+                    "type": "learn",
+                    "word": "I believe",
+                    "image": "img_believe",
+                    "audio": "audio_i_believe",
+                    "sentence": "I believe we can win."
+                },
+                {
+                    "type": "learn",
+                    "word": "I agree",
+                    "image": "img_agree",
+                    "audio": "audio_i_agree",
+                    "sentence": "I agree with you."
+                },
+                {
+                    "type": "learn",
+                    "word": "I disagree",
+                    "image": "img_disagree",
+                    "audio": "audio_i_disagree",
+                    "sentence": "I disagree with that."
+                },
+                {
+                    "type": "match_image",
+                    "instruction": "Select the matching image",
+                    "word": "I agree",
+                    "audio": "audio_i_agree",
+                    "options": [
+                        "img_disagree",
+                        "img_agree",
+                        "img_thinking"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "type": "fill_blank",
+                    "instruction": "Complete: ___ my opinion, this is wrong.",
+                    "sentence": "___ my opinion, this is wrong.",
+                    "options": [
+                        "At",
+                        "In",
+                        "On"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "id": "b1_5",
+            "title": "Health",
+            "icon": "🏥",
+            "description": "At the doctor",
+            "xp": 20,
+            "exercises": [
+                {
+                    "type": "learn",
+                    "word": "Headache",
+                    "image": "img_headache",
+                    "audio": "audio_headache",
+                    "sentence": "I have a headache."
+                },
+                {
+                    "type": "learn",
+                    "word": "Medicine",
+                    "image": "img_medicine",
+                    "audio": "audio_medicine",
+                    "sentence": "Take this medicine."
+                },
+                {
+                    "type": "learn",
+                    "word": "Doctor",
+                    "image": "img_doctor",
+                    "audio": "audio_doctor",
+                    "sentence": "I need to see a doctor."
+                },
+                {
+                    "type": "learn",
+                    "word": "Rest",
+                    "image": "img_rest",
+                    "audio": "audio_rest",
+                    "sentence": "You need to rest."
+                },
+                {
+                    "type": "match_image",
+                    "instruction": "What does he have?",
+                    "word": "Headache",
+                    "audio": "audio_headache",
+                    "options": [
+                        "img_medicine",
+                        "img_headache",
+                        "img_doctor"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "type": "listen_select",
+                    "instruction": "Listen and select",
+                    "audio": "audio_medicine",
+                    "options": [
+                        "Doctor",
+                        "Medicine",
+                        "Rest"
+                    ],
+                    "answer": 1
+                }
+            ]
+        },
+        {
+            "id": "b1_6",
+            "title": "Work",
+            "icon": "💼",
+            "description": "Workplace vocabulary",
+            "xp": 25,
+            "exercises": [
+                {
+                    "type": "learn",
+                    "word": "Meeting",
+                    "image": "img_meeting",
+                    "audio": "audio_meeting",
+                    "sentence": "We have a meeting."
+                },
+                {
+                    "type": "learn",
+                    "word": "Office",
+                    "image": "img_office",
+                    "audio": "audio_office",
+                    "sentence": "I work in an office."
+                },
+                {
+                    "type": "learn",
+                    "word": "Boss",
+                    "image": "img_boss",
+                    "audio": "audio_boss",
+                    "sentence": "My boss is friendly."
+                },
+                {
+                    "type": "learn",
+                    "word": "Colleague",
+                    "image": "img_colleague",
+                    "audio": "audio_colleague",
+                    "sentence": "My colleague helps me."
+                },
+                {
+                    "type": "match_image",
+                    "instruction": "What is this?",
+                    "word": "Meeting",
+                    "audio": "audio_meeting",
+                    "options": [
+                        "img_office",
+                        "img_meeting",
+                        "img_boss"
+                    ],
+                    "answer": 1
+                },
+                {
+                    "type": "tap_pairs",
+                    "instruction": "Match the pairs",
+                    "pairs": [
+                        {
+                            "image": "img_meeting",
+                            "word": "Meeting"
+                        },
+                        {
+                            "image": "img_office",
+                            "word": "Office"
+                        },
+                        {
+                            "image": "img_boss",
+                            "word": "Boss"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
